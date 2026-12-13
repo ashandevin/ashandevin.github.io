@@ -1,5 +1,7 @@
 # Devindu Charles — Portfolio
 
+**Live site:** https://ashandevin.github.io/
+
 A single-page portfolio built with plain HTML, CSS, and JavaScript. No build step, no dependencies.
 
 ## Preview locally
@@ -43,4 +45,4 @@ Hero · About · Skills · Projects · Experience (Education / Awards & Leadersh
 
 ## Deploy
 
-The site is static. For GitHub Pages: create a repository, push this folder's contents, then enable Pages for the branch in the repository settings. Any static host (Netlify, Vercel, Cloudflare Pages) works the same way.
+This repository is published with GitHub Pages at **https://ashandevin.github.io/**. Every push to `main` deploys automatically. The site is static, so any other host (Netlify, Vercel, Cloudflare Pages) works without configuration.
