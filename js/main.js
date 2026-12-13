@@ -449,6 +449,121 @@
   }
 
   /* ---------------------------------------------------------------------
+     GitHub live stats (static values in the HTML are the fallback)
+  --------------------------------------------------------------------- */
+  const GH_USER = "ashandevin";
+  const LANG_CLASS = {
+    PHP: "lang-php",
+    CSS: "lang-css",
+    HTML: "lang-html",
+    JavaScript: "lang-js",
+  };
+
+  function repoIconNode() {
+    const wrapper = document.createElement("span");
+    wrapper.className = "repo__icon";
+    wrapper.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg>';
+    return wrapper;
+  }
+
+  function repoNode(repo) {
+    let url;
+    try {
+      url = new URL(repo.html_url);
+      if (url.protocol !== "https:" || url.hostname !== "github.com") return null;
+    } catch (error) {
+      return null;
+    }
+
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    link.className = "repo";
+    link.href = url.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    const main = document.createElement("span");
+    main.className = "repo__main";
+    const name = document.createElement("strong");
+    name.textContent = String(repo.name || "repository");
+    const desc = document.createElement("span");
+    desc.className = "repo__desc";
+    desc.textContent = String(
+      repo.description || (repo.language ? `${repo.language} repository` : "Public repository")
+    );
+    main.append(name, desc);
+
+    const lang = document.createElement("span");
+    lang.className = "repo__lang";
+    if (repo.language) {
+      const dot = document.createElement("i");
+      dot.className = "lang-dot " + (LANG_CLASS[repo.language] || "");
+      dot.setAttribute("aria-hidden", "true");
+      lang.append(dot, document.createTextNode(String(repo.language)));
+    } else {
+      lang.textContent = "Repo";
+    }
+
+    link.append(repoIconNode(), main, lang);
+    li.append(link);
+    return li;
+  }
+
+  function renderRepos(repos) {
+    const list = $("#repo-list");
+    if (!list || !Array.isArray(repos)) return;
+    const nodes = repos
+      .filter((repo) => repo && !repo.fork)
+      .slice(0, 3)
+      .map(repoNode)
+      .filter(Boolean);
+    if (nodes.length) list.replaceChildren(...nodes);
+  }
+
+  async function loadGitHub() {
+    try {
+      const [userResponse, repoResponse] = await Promise.all([
+        fetch(`https://api.github.com/users/${GH_USER}`, {
+          headers: { Accept: "application/vnd.github+json" },
+        }),
+        fetch(`https://api.github.com/users/${GH_USER}/repos?per_page=100&sort=updated`, {
+          headers: { Accept: "application/vnd.github+json" },
+        }),
+      ]);
+
+      if (userResponse.ok) {
+        const user = await userResponse.json();
+        if (typeof user.public_repos === "number") {
+          $$("[data-gh-repos]").forEach((el) => {
+            el.textContent = String(user.public_repos);
+          });
+        }
+        if (typeof user.created_at === "string") {
+          const year = new Date(user.created_at).getFullYear();
+          if (Number.isFinite(year)) {
+            $$("[data-gh-since]").forEach((el) => {
+              el.textContent = String(year);
+            });
+          }
+        }
+      }
+
+      if (repoResponse.ok) {
+        const repos = await repoResponse.json();
+        if (Array.isArray(repos)) renderRepos(repos);
+      }
+    } catch (error) {
+      // Static, last-known values remain in place.
+    }
+  }
+
+  if ("requestIdleCallback" in window) {
+    window.requestIdleCallback(loadGitHub, { timeout: 3000 });
+  } else {
+    window.setTimeout(loadGitHub, 1500);
+  }
+
+  /* ---------------------------------------------------------------------
      Footer year
   --------------------------------------------------------------------- */
   const year = $("#year");
