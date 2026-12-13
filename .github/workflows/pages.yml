@@ -21,8 +21,14 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      # actions/checkout initializes a SHA-1 repository and cannot fetch this
+      # SHA-256 repository, so grab the exact commit as a tarball instead.
+      - name: Download repository snapshot
+        run: |
+          set -euo pipefail
+          mkdir -p site
+          curl -fsSL "https://github.com/${GITHUB_REPOSITORY}/archive/${GITHUB_SHA}.tar.gz" \
+            | tar -xz -C site --strip-components=1
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -30,7 +36,7 @@ jobs:
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: site
 
       - name: Deploy to GitHub Pages
         id: deployment
