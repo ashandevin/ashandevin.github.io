@@ -536,41 +536,56 @@
     if (nodes.length) list.replaceChildren(...nodes);
   }
 
-  async function loadGitHub() {
-    try {
-      const [userResponse, repoResponse] = await Promise.all([
-        fetch(`https://api.github.com/users/${GH_USER}`, {
-          headers: { Accept: "application/vnd.github+json" },
-        }),
-        fetch(`https://api.github.com/users/${GH_USER}/repos?per_page=100&sort=updated`, {
-          headers: { Accept: "application/vnd.github+json" },
-        }),
-      ]);
+  const GITHUB_TIMEOUT_MS = 6000;
 
-      if (userResponse.ok) {
-        const user = await userResponse.json();
-        if (typeof user.public_repos === "number") {
-          $$("[data-gh-repos]").forEach((el) => {
-            el.textContent = String(user.public_repos);
+  async function fetchGitHubJson(path) {
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), GITHUB_TIMEOUT_MS);
+    try {
+      const response = await fetch(`https://api.github.com/${path}`, {
+        headers: { Accept: "application/vnd.github+json" },
+        signal: controller.signal,
+      });
+      if (!response.ok) throw new Error(`GitHub API ${response.status}`);
+      return await response.json();
+    } finally {
+      window.clearTimeout(timer);
+    }
+  }
+
+  async function loadGitHubProfile() {
+    try {
+      const user = await fetchGitHubJson(`users/${GH_USER}`);
+      if (typeof user.public_repos === "number") {
+        $$("[data-gh-repos]").forEach((el) => {
+          el.textContent = String(user.public_repos);
+        });
+      }
+      if (typeof user.created_at === "string") {
+        const year = new Date(user.created_at).getFullYear();
+        if (Number.isFinite(year)) {
+          $$("[data-gh-since]").forEach((el) => {
+            el.textContent = String(year);
           });
         }
-        if (typeof user.created_at === "string") {
-          const year = new Date(user.created_at).getFullYear();
-          if (Number.isFinite(year)) {
-            $$("[data-gh-since]").forEach((el) => {
-              el.textContent = String(year);
-            });
-          }
-        }
-      }
-
-      if (repoResponse.ok) {
-        const repos = await repoResponse.json();
-        if (Array.isArray(repos)) renderRepos(repos);
       }
     } catch (error) {
-      // Static, last-known values remain in place.
+      // Static, last-known profile values remain in place.
     }
+  }
+
+  async function loadGitHubRepos() {
+    try {
+      const repos = await fetchGitHubJson(`users/${GH_USER}/repos?per_page=100&sort=updated`);
+      if (Array.isArray(repos)) renderRepos(repos);
+    } catch (error) {
+      // Static, last-known repository list remains in place.
+    }
+  }
+
+  function loadGitHub() {
+    loadGitHubProfile();
+    loadGitHubRepos();
   }
 
   if ("requestIdleCallback" in window) {
