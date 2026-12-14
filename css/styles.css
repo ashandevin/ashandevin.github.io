@@ -12,7 +12,7 @@
   --ink: #0B1526;
   --ink-soft: #27354A;
   --muted: #5A687D;
-  --muted-2: #8390A3;
+  --muted-2: #5F6D82;
   --primary: #1F5EFF;
   --primary-dark: #1243C8;
   --primary-soft: #E9EFFF;
@@ -326,6 +326,7 @@ html:not(.js) .preloader { display: none; }
 .nav__link:hover::after,
 .nav__link.is-active::after { transform: scaleX(1); }
 .nav__link.is-active { color: var(--primary); }
+main:focus { outline: none; }
 
 .nav__cta { display: none; }
 
@@ -1739,9 +1740,9 @@ a.contact-card:hover {
   padding: 24px;
   visibility: hidden;
   opacity: 0;
-  transition: opacity .3s ease, visibility .3s ease;
+  transition: opacity .3s ease, visibility 0s linear .3s;
 }
-.modal.is-open { visibility: visible; opacity: 1; }
+.modal.is-open { visibility: visible; opacity: 1; transition: opacity .3s ease, visibility 0s; }
 .modal__backdrop {
   position: absolute;
   inset: 0;
@@ -1815,7 +1816,7 @@ a.contact-card:hover {
   text-transform: uppercase;
   color: var(--muted);
 }
-.modal__content h4 {
+.modal__content .modal-subheading {
   margin: 22px 0 10px;
   font-family: var(--font-mono);
   font-size: 9.5px;
@@ -1929,7 +1930,7 @@ html.js [data-reveal][data-delay="3"] { transition-delay: .3s; }
   .nav__link { padding: 12px 13px; border-radius: 8px; font-size: 11px; }
   .nav__link::after { display: none; }
   .nav__link:hover { background: var(--surface-2); }
-  .nav__link.is-active { background: var(--primary-soft); }
+  .nav__link.is-active { background: var(--primary-soft); color: var(--primary-dark); }
   .nav__cta {
     display: flex;
     align-items: center;
@@ -1988,7 +1989,8 @@ html.js [data-reveal][data-delay="3"] { transition-delay: .3s; }
   .container { width: calc(100% - 40px); }
   .projects-grid { grid-template-columns: 1fr; }
   .hero__meta { flex-direction: column; align-items: flex-start; gap: 10px; }
-  .hero__actions .btn { flex: 1 1 auto; }
+  .hero__actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .hero__actions .btn--primary { grid-column: 1 / -1; }
   .float-card { padding: 8px 10px; gap: 7px; }
   .float-card__icon { width: 26px; height: 26px; }
   .float-card__text strong { font-size: 10.5px; }

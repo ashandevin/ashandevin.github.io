@@ -88,7 +88,10 @@
       if (section.offsetTop <= spyLine) current = section.id;
     });
     navLinks.forEach((link) => {
-      link.classList.toggle("is-active", link.getAttribute("href") === "#" + current);
+      const isActive = link.getAttribute("href") === "#" + current;
+      link.classList.toggle("is-active", isActive);
+      if (isActive) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
     });
 
     ticking = false;
@@ -300,7 +303,14 @@
     modal.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
     lastFocused = document.activeElement;
-    window.requestAnimationFrame(() => modalClose.focus());
+    window.requestAnimationFrame(() => {
+      modalClose.focus();
+      window.setTimeout(() => {
+        if (modal.classList.contains("is-open") && !modalDialog.contains(document.activeElement)) {
+          modalClose.focus();
+        }
+      }, 80);
+    });
   }
 
   function closeModal() {
@@ -311,18 +321,23 @@
     if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
   }
 
+  document.addEventListener("focusin", (event) => {
+    if (!modal.classList.contains("is-open")) return;
+    if (!modalDialog.contains(event.target)) modalClose.focus();
+  });
+
   function projectModal(project) {
     return `
       <span class="modal-kicker">${escapeHtml(project.badge)}</span>
       <h2 id="modal-title">${escapeHtml(project.title)}</h2>
       <p class="modal-meta"><span>${escapeHtml(project.kicker)}</span></p>
-      <h4>Overview</h4>
+      <h3 class="modal-subheading">Overview</h3>
       <p>${escapeHtml(project.overview)}</p>
-      <h4>What I built</h4>
+      <h3 class="modal-subheading">What I built</h3>
       <ul class="modal-list">
         ${project.highlights.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
       </ul>
-      <h4>Stack</h4>
+      <h3 class="modal-subheading">Stack</h3>
       <ul class="chips">
         ${project.stack.map((item) => `<li class="chip">${escapeHtml(item)}</li>`).join("")}
       </ul>
@@ -512,8 +527,9 @@
   function renderRepos(repos) {
     const list = $("#repo-list");
     if (!list || !Array.isArray(repos)) return;
+    const ignored = new Set([`${GH_USER}.github.io`, GH_USER]);
     const nodes = repos
-      .filter((repo) => repo && !repo.fork)
+      .filter((repo) => repo && !repo.fork && !ignored.has(String(repo.name || "").toLowerCase()))
       .slice(0, 3)
       .map(repoNode)
       .filter(Boolean);
@@ -568,4 +584,6 @@
   --------------------------------------------------------------------- */
   const year = $("#year");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  window.__portfolioReady = true;
 })();
