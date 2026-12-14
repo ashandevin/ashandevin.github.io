@@ -20,11 +20,15 @@ Then visit http://localhost:8000.
 ```
 portfolio/
 ├── index.html                         # All sections and content
+├── 404.html                           # Branded not-found page
+├── robots.txt                         # Crawl rules
+├── sitemap.xml                        # Single-page sitemap
 ├── css/styles.css                     # Design system + responsive layout
 ├── js/main.js                         # Interactions, modals, filters, GitHub fetch
 └── assets/
     ├── profile.webp / profile.jpg     # Hero portrait
-    ├── github-avatar.jpg              # Software GitHub profile card avatar
+    ├── github-avatar.jpg              # GitHub profile card avatar
+    ├── og-card.jpg                    # 1200×630 social preview image
     ├── Devindu_Charles_CV.pdf         # Linked from every "Download CV" button
     └── favicon.svg
 ```
