@@ -16,6 +16,10 @@ concurrency:
 
 jobs:
   deploy:
+    # Only the production branch `main` may publish to Pages.
+    # Development pushes never trigger this workflow, and manual runs from
+    # any other branch are skipped by this guard.
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -3,1103 +3,458 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'sha256-bxaFgj6Ffv/T9axIA5cUECWzyMBPov3GZ8b25DrSuVE=' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' 'sha256-VG0tEAx3SkTRrpx2HmZargbBMfwkDJDn6AGec9CNbfc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; form-action 'self'; upgrade-insecure-requests">
-  <title>Devindu Charles</title>
-  <meta name="description" content="Portfolio of Devindu Charles — cybersecurity undergraduate pursuing a BSc (Hons) in Ethical Hacking and Network Security at NIBM, with a foundation in networking, Windows Server, and IT infrastructure. CCNA-trained, based in Colombo, Sri Lanka.">
-  <meta name="theme-color" content="#F5F7FB">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Devindu Charles — Portfolio Coming Soon</title>
+  <meta name="description" content="A new digital experience is taking shape. Devindu Charles's personal portfolio is currently under development — coming soon.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFFFF">
   <meta name="author" content="Devindu Charles">
   <meta name="google-site-verification" content="mlioG-flvKmuYa--1r0jFYvubeK4Iml5LoK2gBfXMrk">
-  <link rel="canonical" href="https://ashandevin.github.io/">
-  <meta property="og:title" content="Devindu Charles | Cybersecurity Undergraduate">
-  <meta property="og:description" content="Cybersecurity undergraduate pursuing a BSc (Hons) in Ethical Hacking and Network Security — portfolio, labs and field notes.">
+  <meta property="og:title" content="Devindu Charles — Portfolio Coming Soon">
+  <meta property="og:description" content="A new digital experience is taking shape. Something meaningful is on its way — stay tuned.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ashandevin.github.io/">
-  <meta property="og:site_name" content="Devindu Charles">
-  <meta property="og:image" content="https://ashandevin.github.io/assets/og-card.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Devindu Charles — Cybersecurity Undergraduate">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Devindu Charles | Cybersecurity Undergraduate">
-  <meta name="twitter:description" content="Cybersecurity undergraduate pursuing a BSc (Hons) in Ethical Hacking and Network Security — portfolio, labs and field notes.">
-  <meta name="twitter:image" content="https://ashandevin.github.io/assets/og-card.jpg">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Devindu Charles",
-    "jobTitle": "Cybersecurity Undergraduate",
-    "url": "https://ashandevin.github.io/",
-    "image": "https://ashandevin.github.io/assets/og-card.jpg",
-    "description": "Portfolio of Devindu Charles — cybersecurity undergraduate pursuing a BSc (Hons) in Ethical Hacking and Network Security at NIBM, with a foundation in networking, Windows Server, and IT infrastructure.",
-    "email": "mailto:ashandevin@gmail.com",
-    "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" },
-    "sameAs": [
-      "https://github.com/ashandevin",
-      "https://www.linkedin.com/in/devindu-charles"
-    ]
-  }
-  </script>
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJEZXZpbmR1IENoYXJsZXMiPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSIjMUY1RUZGIi8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIuOTUiPgogICAgPHBhdGggZD0iTTIwIDIyIDQ0IDMyIDIwIDQyIi8+CiAgICA8cGF0aCBkPSJNMjAgMjJ2MjAiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iMjAiIGN5PSIyMiIgcj0iNCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxjaXJjbGUgY3g9IjQ0IiBjeT0iMzIiIHI9IjQiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjQyIiByPSI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --ink: #0B1526;
+      --ink-soft: #27354A;
+      --muted: #5A687D;
+      --primary: #1F5EFF;
+      --primary-dark: #1243C8;
+      --cyan-bright: #0891B2;
+      --line: rgba(11, 21, 38, .10);
+      --line-soft: rgba(11, 21, 38, .06);
+      --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+      --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease: cubic-bezier(.2, .7, .2, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      position: relative;
+      overflow-x: hidden;
+      font-family: var(--sans);
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    ::selection { background: rgba(31, 94, 255, .18); }
+    a { color: inherit; }
+    h1, p { margin: 0; }
+    :focus-visible { outline: 2px solid var(--primary); outline-offset: 4px; border-radius: 4px; }
+
+    /* ---------- Backdrop ---------- */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background: var(--bg);
+    }
+    .glow { position: absolute; border-radius: 50%; filter: blur(6px); }
+    .glow--one {
+      width: min(78vw, 880px);
+      aspect-ratio: 1;
+      right: -22vw;
+      top: -30vw;
+      background: radial-gradient(circle, rgba(31, 94, 255, .15), rgba(31, 94, 255, 0) 64%);
+    }
+    .glow--two {
+      width: min(64vw, 700px);
+      aspect-ratio: 1;
+      left: -22vw;
+      bottom: -30vw;
+      background: radial-gradient(circle, rgba(8, 145, 178, .11), rgba(8, 145, 178, 0) 64%);
+    }
+    .grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(31, 94, 255, .055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(31, 94, 255, .055) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 46%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 85% 75% at 50% 46%, #000 35%, transparent 100%);
+    }
+    .mesh { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .85; }
+    .orbit { position: absolute; border-radius: 50%; pointer-events: none; }
+    .orbit--outer {
+      width: min(60vw, 760px);
+      aspect-ratio: 1;
+      right: -16vw;
+      top: -20vw;
+      border: 1px dashed rgba(31, 94, 255, .24);
+      animation: spin 110s linear infinite;
+    }
+    .orbit--outer::before {
+      content: "";
+      position: absolute;
+      inset: 11%;
+      border-radius: 50%;
+      border: 1px solid rgba(31, 94, 255, .11);
+    }
+    .orbit--inner {
+      width: min(46vw, 480px);
+      aspect-ratio: 1;
+      left: -13vw;
+      bottom: -20vw;
+      border: 1px solid rgba(8, 145, 178, .18);
+      animation: spin 150s linear infinite reverse;
+    }
+    .orbit--inner::before {
+      content: "";
+      position: absolute;
+      inset: 12%;
+      border-radius: 50%;
+      border: 1px dashed rgba(8, 145, 178, .16);
+    }
+    .orbit__dot { position: absolute; border-radius: 50%; }
+    .orbit__dot--blue {
+      width: 10px;
+      height: 10px;
+      top: 13%;
+      left: 22%;
+      background: var(--primary);
+      box-shadow: 0 0 0 5px rgba(255, 255, 255, .9), 0 0 0 6px rgba(31, 94, 255, .14);
+    }
+    .orbit__dot--cyan {
+      width: 6px;
+      height: 6px;
+      top: 66%;
+      left: 4%;
+      background: var(--cyan-bright);
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, .9);
+    }
+    .orbit__dot--ring {
+      width: 12px;
+      height: 12px;
+      top: 8%;
+      right: 24%;
+      background: #fff;
+      border: 2px solid var(--primary);
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, .9);
+    }
+    .spark {
+      position: absolute;
+      border-radius: 50%;
+      background: var(--primary);
+      opacity: .5;
+      animation: drift 9s ease-in-out infinite;
+    }
+    .spark--1 { width: 5px; height: 5px; top: 22%; left: 14%; animation-delay: -2s; }
+    .spark--2 { width: 4px; height: 4px; top: 72%; right: 16%; background: var(--cyan-bright); animation-delay: -5s; }
+    .spark--3 { width: 6px; height: 6px; top: 84%; left: 34%; opacity: .35; animation-delay: -1s; }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(8px, -12px); } }
+
+    /* ---------- Page ---------- */
+    .page {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+      min-height: 100svh;
+      width: min(1320px, 100%);
+      margin: 0 auto;
+      padding: 0 clamp(20px, 5vw, 56px);
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 88px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--display);
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -.025em;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+      transform: translateY(1px);
+    }
+    .top__meta {
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .stage {
+      display: grid;
+      place-items: center;
+      padding: clamp(28px, 5vh, 64px) 0;
+    }
+    .coming {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: min(1000px, 100%);
+      text-align: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .86);
+      box-shadow: 0 2px 0 rgba(11, 21, 38, .02);
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    .status-pill__dot {
+      position: relative;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+    .status-pill__dot::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1px solid rgba(31, 94, 255, .4);
+      animation: ping 2.2s ease-out infinite;
+    }
+    @keyframes ping {
+      0% { transform: scale(.6); opacity: .9; }
+      70%, 100% { transform: scale(1.6); opacity: 0; }
+    }
+
+    .title {
+      margin-top: 26px;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(2.25rem, 5vw, 4.2rem);
+      line-height: .98;
+      letter-spacing: -.045em;
+      color: var(--ink);
+    }
+    .title__line { display: block; }
+    .title__line--accent {
+      margin-top: .08em;
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.1em;
+      line-height: 1;
+      letter-spacing: -.012em;
+      color: var(--primary);
+    }
+
+    .copy {
+      max-width: 640px;
+      margin-top: 26px;
+      font-size: clamp(15px, 1.25vw, 17px);
+      line-height: 1.75;
+      color: var(--muted);
+    }
+    .copy__lead { margin-top: 10px; color: var(--ink-soft); font-weight: 500; }
+
+    .status-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      width: min(560px, 100%);
+      margin-top: 34px;
+    }
+    .status-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 7px;
+      padding: 17px 20px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, .86);
+      box-shadow: 0 22px 50px -36px rgba(11, 21, 38, .35);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      text-align: left;
+    }
+    .status-card__label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .dot { width: 6px; height: 6px; border-radius: 50%; flex: none; }
+    .dot--blue { background: var(--primary); }
+    .dot--cyan { background: var(--cyan-bright); }
+    .status-card strong {
+      font-family: var(--display);
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      color: var(--ink);
+    }
+
+    .closing { margin-top: 30px; font-size: 14px; line-height: 1.6; color: var(--muted); }
+    .closing em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.35em;
+      letter-spacing: -.005em;
+      color: var(--ink);
+    }
+
+    .foot {
+      padding: 24px 0 28px;
+      border-top: 1px solid var(--line-soft);
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .08em;
+      color: var(--muted);
+    }
+
+    .rise {
+      animation: rise .9s var(--ease) both;
+      animation-delay: var(--d, 0ms);
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 760px) {
+      .mesh { display: none; }
+      .top { height: 76px; }
+      .orbit--outer { width: 86vw; right: -38vw; top: -16vw; }
+      .orbit--inner { width: 72vw; left: -34vw; bottom: -14vw; }
+    }
+    @media (max-width: 520px) {
+      .top__meta { display: none; }
+      .title { margin-top: 22px; }
+      .copy { margin-top: 20px; line-height: 1.7; }
+      .status-grid { grid-template-columns: 1fr; gap: 10px; width: min(360px, 100%); }
+      .status-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 16px;
+      }
+      .status-card__label { font-size: 9px; }
+      .status-card strong { font-size: 15px; }
+      .closing { margin-top: 24px; font-size: 13px; }
+      .foot { padding: 18px 0 22px; font-size: 9px; letter-spacing: .06em; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- Icon sprite -->
-  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
-    <symbol id="i-school" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></symbol>
-    <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1.5"/><rect x="2" y="16" width="6" height="6" rx="1.5"/><rect x="16" y="16" width="6" height="6" rx="1.5"/><path d="M12 8v4M5 16v-2a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2"/></symbol>
-    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></symbol>
-    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 4 3-4 3M13 15h5"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-4.5"/></symbol>
-    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="m8.5 13-2 9 5.5-3 5.5 3-2-9"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 4.6a3.5 3.5 0 0 1 0 6.8M20 13.6a6.5 6.5 0 0 1 1.5 6.4"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13 4l-2 16"/></symbol>
-    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></symbol>
-    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></symbol>
-  </svg>
-
-  <div class="preloader" id="preloader" role="status" aria-live="polite">
-    <div class="preloader__inner">
-      <div class="loading-bars" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-      <p class="preloader__label">Loading portfolio</p>
-      <span class="sr-only">Loading page content</span>
+  <div class="backdrop" aria-hidden="true">
+    <div class="glow glow--one"></div>
+    <div class="glow glow--two"></div>
+    <div class="grid"></div>
+    <svg class="mesh" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <g fill="none" stroke="#1F5EFF" stroke-opacity=".13" stroke-width="1">
+        <path d="M1120 130 1230 205 1195 335 1065 315 1030 195Z"/>
+        <path d="M1230 205 1345 175M1195 335 1310 420M1065 315 980 430"/>
+        <path d="M190 650 300 600 375 695 315 800 190 775Z"/>
+        <path d="M300 600 420 548M375 695 490 705M190 650 80 600"/>
+      </g>
+      <g fill="#1F5EFF" fill-opacity=".28">
+        <circle cx="1120" cy="130" r="3.5"/><circle cx="1230" cy="205" r="4.5"/><circle cx="1195" cy="335" r="3.5"/><circle cx="1065" cy="315" r="3"/><circle cx="1030" cy="195" r="3"/>
+        <circle cx="190" cy="650" r="3.5"/><circle cx="300" cy="600" r="4"/><circle cx="375" cy="695" r="3.5"/><circle cx="315" cy="800" r="3"/><circle cx="190" cy="775" r="3"/>
+      </g>
+      <g fill="#0891B2" fill-opacity=".45">
+        <circle cx="1345" cy="175" r="2.5"/><circle cx="1310" cy="420" r="2.5"/><circle cx="80" cy="600" r="2.5"/><circle cx="420" cy="548" r="2.5"/>
+      </g>
+    </svg>
+    <div class="orbit orbit--outer">
+      <span class="orbit__dot orbit__dot--blue"></span>
+      <span class="orbit__dot orbit__dot--cyan"></span>
     </div>
+    <div class="orbit orbit--inner">
+      <span class="orbit__dot orbit__dot--ring"></span>
+    </div>
+    <span class="spark spark--1"></span>
+    <span class="spark spark--2"></span>
+    <span class="spark spark--3"></span>
   </div>
 
-  <header class="site-header" id="site-header">
-    <div class="container header__inner">
-      <a class="brand" href="#home" aria-label="Devindu Charles — home">
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="/" aria-label="Devindu Charles — home">
         Devindu Charles<span class="brand__dot" aria-hidden="true"></span>
       </a>
+      <span class="top__meta">Personal Portfolio · 2026</span>
+    </header>
 
-      <nav class="nav" id="primary-nav" aria-label="Primary">
-        <a class="nav__link" href="#about">About</a>
-        <a class="nav__link" href="#skills">Skills</a>
-        <a class="nav__link" href="#projects">Projects</a>
-        <a class="nav__link" href="#experience">Experience</a>
-        <a class="nav__link" href="#github">GitHub</a>
-        <a class="nav__link" href="#notes">Notes</a>
-        <a class="nav__link" href="#contact">Contact</a>
-        <a class="nav__cta" href="assets/Devindu_Charles_CV.pdf" download>Download CV</a>
-      </nav>
+    <main class="stage">
+      <section class="coming" aria-labelledby="coming-title">
+        <span class="status-pill rise" style="--d:40ms"><span class="status-pill__dot" aria-hidden="true"></span>Under Development</span>
 
-      <div class="header__actions">
-        <a class="btn btn--primary btn--sm header__cv" href="assets/Devindu_Charles_CV.pdf" download>
-          Download CV
-          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
-        </a>
-        <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
-          <svg class="icon nav-toggle__open" aria-hidden="true"><use href="#i-menu"></use></svg>
-          <svg class="icon nav-toggle__close" aria-hidden="true"><use href="#i-close"></use></svg>
-        </button>
-      </div>
-    </div>
-  </header>
+        <h1 class="title rise" id="coming-title" style="--d:120ms">
+          <span class="title__line">A New Digital Experience</span>
+          <span class="title__line title__line--accent">Is Taking Shape.</span>
+        </h1>
 
-  <main id="main" tabindex="-1">
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="container hero__grid">
-        <div class="hero__content" data-reveal>
-          <div class="hero__meta">
-            <span class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Cybersecurity Undergraduate</span>
-            <span class="hero__location"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>Colombo, Sri Lanka</span>
+        <div class="copy rise" style="--d:220ms">
+          <p>I'm currently working on my personal portfolio to bring together my projects, technical experience, and engineering journey in one place.</p>
+          <p class="copy__lead">Something meaningful is on its way. Stay tuned!</p>
+        </div>
+
+        <div class="status-grid rise" style="--d:320ms">
+          <div class="status-card">
+            <span class="status-card__label"><span class="dot dot--blue" aria-hidden="true"></span>Website Status</span>
+            <strong>Under Development</strong>
           </div>
-
-          <p class="eyebrow hero__eyebrow">BSc (Hons) in Ethical Hacking and Network Security <br> National Institute of Business Management</p>
-
-          <h1 class="hero__title">
-            <span class="hero__name">Devindu</span>
-            <span class="hero__name hero__name--accent">Charles.</span>
-          </h1>
-
-          <p class="hero__intro">
-            I'm a cybersecurity undergraduate pursuing a BSc (Hons) in Ethical Hacking and Network Security at NIBM,
-            with a foundation in IT infrastructure, Windows Server administration, and enterprise networking.
-            CCNA-trained with the Cisco Network Security course completed, plus hands-on experience in system
-            administration, IT support, and network troubleshooting.
-          </p>
-
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#projects">
-              Explore Projects
-              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
-            </a>
-            <a class="btn btn--outline" href="assets/Devindu_Charles_CV.pdf" download>
-              Download CV
-              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
-            </a>
-            <a class="btn btn--ghost" href="#contact">Get In Touch</a>
+          <div class="status-card">
+            <span class="status-card__label"><span class="dot dot--cyan" aria-hidden="true"></span>Official Launch</span>
+            <strong>Coming Soon</strong>
           </div>
         </div>
 
-        <div class="hero__visual" data-reveal data-delay="1">
-          <div class="portrait">
-            <div class="portrait__glow" aria-hidden="true"></div>
-            <div class="orbit orbit--outer" aria-hidden="true"></div>
-            <div class="orbit orbit--inner" aria-hidden="true"></div>
-            <span class="orbit-dot orbit-dot--1" aria-hidden="true"></span>
-            <span class="orbit-dot orbit-dot--2" aria-hidden="true"></span>
-            <span class="orbit-dot orbit-dot--3" aria-hidden="true"></span>
-            <span class="orbit-dot orbit-dot--4" aria-hidden="true"></span>
+        <p class="closing rise" style="--d:420ms">Thank you for stopping by. <em>I'll see you soon!</em></p>
+      </section>
+    </main>
 
-            <figure class="portrait__frame">
-              <picture>
-                <source srcset="assets/profile.webp" type="image/webp">
-                <img src="assets/profile.jpg" alt="Portrait of Devindu Charles" width="1100" height="1100" fetchpriority="high">
-              </picture>
-            </figure>
-
-            <div class="float-card float-card--ccna">
-              <span class="float-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
-              <span class="float-card__text"><strong>CCNA</strong><span>Cisco Networking Academy</span></span>
-            </div>
-            <div class="float-card float-card--gpa">
-              <span class="float-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg></span>
-              <span class="float-card__text"><strong>BSc (Hons)</strong><span>Ethical Hacking &amp; Network Security</span></span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="container">
-        <div class="capability">
-          <a class="cap-card" href="#skills" data-reveal>
-            <span class="cap-card__head"><span class="mono-accent">01 / Networking</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-            <span class="cap-card__text">Cisco routing and switching, VLAN segmentation, ACLs, and ASA / FortiGate firewall practice.</span>
-          </a>
-          <a class="cap-card" href="#skills" data-reveal data-delay="1">
-            <span class="cap-card__head"><span class="mono-accent">02 / Windows Server</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-            <span class="cap-card__text">AD DS, DNS, DHCP, WDS, WSUS, and Group Policy in a virtual enterprise lab.</span>
-          </a>
-          <a class="cap-card" href="#skills" data-reveal data-delay="2">
-            <span class="cap-card__head"><span class="mono-accent">03 / Systems &amp; Hardware</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-            <span class="cap-card__text">Windows and Linux administration, hardware repair, and end-to-end troubleshooting.</span>
-          </a>
-          <a class="cap-card" href="#skills" data-reveal data-delay="3">
-            <span class="cap-card__head"><span class="mono-accent">04 / Paths &amp; Tooling</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-            <span class="cap-card__text">Following AWS, DevOps &amp; TechOps, and FortiGate paths, with C and Python fundamentals.</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="tag">[ 01 · Background &amp; Infrastructure ]</span>
-          <h2>Networking-first foundations,<br><em>hands-on infrastructure.</em></h2>
-        </div>
-
-        <div class="about-grid">
-          <article class="card about-academic" data-reveal>
-            <header class="card-head">
-              <div class="card-title">
-                <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-school"></use></svg></span>
-                <h3>Academic Pathway</h3>
-              </div>
-              <span class="badge badge--soft">GPA 3.86</span>
-            </header>
-
-            <ol class="mini-timeline">
-              <li>
-                <span class="mini-timeline__marker" aria-hidden="true"></span>
-                <div class="mini-timeline__body">
-                  <div class="mini-timeline__top">
-                    <h4>Diploma in Network Engineering</h4>
-                    <span class="badge badge--live">Ongoing</span>
-                  </div>
-                  <p class="mini-timeline__org">National Institute of Business Management (NIBM)</p>
-                  <p class="mini-timeline__dates">Jul 2025 – Aug 2026 · GPA 3.86</p>
-                  <p class="mini-timeline__desc">Network design, enterprise infrastructure, and hands-on Cisco lab work.</p>
-                </div>
-              </li>
-              <li>
-                <span class="mini-timeline__marker" aria-hidden="true"></span>
-                <div class="mini-timeline__body">
-                  <div class="mini-timeline__top">
-                    <h4>Certificate in Network Engineering</h4>
-                    <span class="badge badge--soft">Completed</span>
-                  </div>
-                  <p class="mini-timeline__org">National Institute of Business Management (NIBM)</p>
-                  <p class="mini-timeline__dates">Oct 2025 – Jan 2026</p>
-                  <p class="mini-timeline__desc">Routing, switching, network fundamentals, and security foundations.</p>
-                </div>
-              </li>
-              <li>
-                <span class="mini-timeline__marker" aria-hidden="true"></span>
-                <div class="mini-timeline__body">
-                  <div class="mini-timeline__top">
-                    <h4>Diploma in Computer Hardware with Network</h4>
-                    <span class="badge badge--soft">Completed</span>
-                  </div>
-                  <p class="mini-timeline__org">National Youth Service Council · Vocational Training Center, Dehiwala</p>
-                  <p class="mini-timeline__dates">Jan 2025 – Sep 2025</p>
-                  <p class="mini-timeline__desc">PC hardware, network cabling, diagnostics, and IT support fundamentals.</p>
-                </div>
-              </li>
-            </ol>
-
-            <div class="cert-block">
-              <h4 class="mono-label">Certifications &amp; Learning Paths</h4>
-              <ul class="cert-grid">
-                <li class="cert-item">
-                  <span class="cert-item__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
-                  <span class="cert-item__text"><strong>CCNA Learning Path</strong><span>Cisco Networking Academy · Completed</span></span>
-                </li>
-                <li class="cert-item">
-                  <span class="cert-item__icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
-                  <span class="cert-item__text"><strong>Network Security</strong><span>Cisco Networking Academy · Completed</span></span>
-                </li>
-                <li class="cert-item">
-                  <span class="cert-item__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
-                  <span class="cert-item__text"><strong>AWS &amp; DevOps</strong><span>Guided learning paths · In progress</span></span>
-                </li>
-                <li class="cert-item">
-                  <span class="cert-item__icon"><svg class="icon" aria-hidden="true"><use href="#i-server"></use></svg></span>
-                  <span class="cert-item__text"><strong>FortiGate Firewall</strong><span>Hands-on learning · In progress</span></span>
-                </li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card about-prose" data-reveal data-delay="1">
-            <h3>Networking-first, systems-minded</h3>
-            <p>
-              I'm a cybersecurity undergraduate based in Colombo, Sri Lanka, pursuing a BSc (Hons) in Ethical Hacking
-              and Network Security at NIBM, with a foundation in IT infrastructure, Windows Server administration,
-              and enterprise networking.
-            </p>
-            <p>
-              I've completed the Cisco Networking Academy CCNA learning path and Cisco Network Security course, with
-              hands-on experience across system administration, IT support, and network troubleshooting.
-            </p>
-            <p>
-              From designing VLAN-segmented enterprise topologies to standing up Active Directory, DNS, and Group Policy
-              in a virtual server lab, I like building environments that are secure, observable, and easy to operate.
-              I'm currently following AWS, DevOps &amp; TechOps, and FortiGate firewall paths.
-            </p>
-
-            <div class="competency">
-              <h4 class="mono-label">Core Engineering Competencies</h4>
-              <ul class="chips">
-                <li class="chip">Cisco Networking</li>
-                <li class="chip">Windows Server</li>
-                <li class="chip">Active Directory</li>
-                <li class="chip">DNS &amp; DHCP</li>
-                <li class="chip">VMware Workstation</li>
-                <li class="chip">Linux</li>
-                <li class="chip">Network Security</li>
-                <li class="chip">C / Python</li>
-              </ul>
-            </div>
-
-            <dl class="quick-facts">
-              <div><dt>Based in</dt><dd>Colombo, Sri Lanka</dd></div>
-              <div><dt>Studying</dt><dd>Ethical Hacking &amp; Network Security · NIBM</dd></div>
-              <div><dt>Focus</dt><dd>Cybersecurity &amp; network infrastructure</dd></div>
-              <div><dt>Currently</dt><dd>AWS · DevOps · FortiGate</dd></div>
-            </dl>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head section-head--center" data-reveal>
-          <span class="tag">[ 02 · Tech Arsenal &amp; Tooling ]</span>
-          <h2>Technical Stack &amp; <em>Core Tooling</em></h2>
-          <p>Enterprise networking, Windows Server administration, and hands-on systems support.</p>
-        </div>
-
-        <div class="filters" role="group" aria-label="Filter skill categories" data-reveal>
-          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All Tools</button>
-          <button class="filter" type="button" data-filter="networking" aria-pressed="false">Networking</button>
-          <button class="filter" type="button" data-filter="server" aria-pressed="false">Windows Server</button>
-          <button class="filter" type="button" data-filter="systems" aria-pressed="false">Systems &amp; Hardware</button>
-          <button class="filter" type="button" data-filter="languages" aria-pressed="false">Languages &amp; Paths</button>
-        </div>
-
-        <div class="skills-grid">
-          <article class="card skill-card" data-category="networking" data-reveal>
-            <header class="skill-card__head">
-              <div class="card-title">
-                <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></span>
-                <h3>Networking</h3>
-              </div>
-              <span class="badge badge--soft">12 Tools</span>
-            </header>
-            <p class="skill-card__desc">Designing, configuring, and securing enterprise networks with Cisco switching, routing, and firewall policy.</p>
-            <ul class="chips">
-              <li class="chip">Cisco Routers &amp; Switches</li>
-              <li class="chip">Cisco ASA Firewall</li>
-              <li class="chip">FortiGate · Learning</li>
-              <li class="chip">VLANs &amp; VTP</li>
-              <li class="chip">Inter-VLAN Routing</li>
-              <li class="chip">IPv4 / VLSM</li>
-              <li class="chip">NAT &amp; ACLs</li>
-              <li class="chip">EtherChannel</li>
-              <li class="chip">DHCP &amp; DNS</li>
-              <li class="chip">Dual ISP Redundancy</li>
-              <li class="chip">SSH &amp; Syslog</li>
-              <li class="chip">TFTP Config Backups</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card" data-category="server" data-reveal data-delay="1">
-            <header class="skill-card__head">
-              <div class="card-title">
-                <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-server"></use></svg></span>
-                <h3>Windows Server</h3>
-              </div>
-              <span class="badge badge--soft">9 Tools</span>
-            </header>
-            <p class="skill-card__desc">Building and administering Windows Server environments with centralized identity, addressing, deployment, and updates.</p>
-            <ul class="chips">
-              <li class="chip">Windows Server 2019</li>
-              <li class="chip">Active Directory (AD DS)</li>
-              <li class="chip">Domain Administration</li>
-              <li class="chip">OUs &amp; Security Groups</li>
-              <li class="chip">DNS</li>
-              <li class="chip">DHCP</li>
-              <li class="chip">WDS</li>
-              <li class="chip">WSUS</li>
-              <li class="chip">Group Policy</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card" data-category="systems" data-reveal>
-            <header class="skill-card__head">
-              <div class="card-title">
-                <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-monitor"></use></svg></span>
-                <h3>Systems &amp; Hardware</h3>
-              </div>
-              <span class="badge badge--soft">8 Tools</span>
-            </header>
-            <p class="skill-card__desc">Supporting Windows and Linux systems end to end — from OS troubleshooting and hardware repair to structured network cabling.</p>
-            <ul class="chips">
-              <li class="chip">Windows 7 – 11</li>
-              <li class="chip">Linux Mint</li>
-              <li class="chip">Kali Linux</li>
-              <li class="chip">Ubuntu</li>
-              <li class="chip">Arch Linux</li>
-              <li class="chip">OS Troubleshooting</li>
-              <li class="chip">Hardware Repair</li>
-              <li class="chip">Network Cabling</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card" data-category="languages" data-reveal data-delay="1">
-            <header class="skill-card__head">
-              <div class="card-title">
-                <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-terminal"></use></svg></span>
-                <h3>Languages &amp; Paths</h3>
-              </div>
-              <span class="badge badge--soft">6 Tools</span>
-            </header>
-            <p class="skill-card__desc">Scripting fundamentals and the platforms behind my labs, coursework, and guided learning paths.</p>
-            <ul class="chips">
-              <li class="chip">C</li>
-              <li class="chip">Python</li>
-              <li class="chip">VMware Workstation</li>
-              <li class="chip">Arduino &amp; Digital Logic</li>
-              <li class="chip">AWS · Learning</li>
-              <li class="chip">DevOps &amp; TechOps · Learning</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="card soft-skills" data-reveal>
-          <div class="soft-skills__intro">
-            <span class="mono-label">Soft Skills</span>
-            <h3>Built to collaborate.</h3>
-            <p>Honed through labs, competitions, karate, and student leadership.</p>
-          </div>
-          <ul class="soft-skills__chips">
-            <li>Communication</li>
-            <li>Collaboration &amp; Teamwork</li>
-            <li>Problem-Solving</li>
-            <li>Adaptability</li>
-            <li>Time Management</li>
-            <li>Critical Thinking</li>
-            <li>Leadership</li>
-            <li>Learning Agility</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head section-head--split" data-reveal>
-          <div>
-            <span class="tag">[ 03 · Featured Builds ]</span>
-            <h2>Featured <em>Engineering Projects</em></h2>
-            <p>Hands-on builds across enterprise networking, Windows Server, and digital hardware.</p>
-          </div>
-          <a class="link-underline" href="https://github.com/ashandevin" target="_blank" rel="noopener noreferrer">
-            More on GitHub
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
-          </a>
-        </div>
-
-        <div class="projects-grid">
-          <article class="card project-card" data-reveal>
-            <button class="project-card__cover project-card__cover--lab js-project" type="button" data-project="server-lab" aria-haspopup="dialog" aria-controls="detail-modal" aria-label="Open details for Enterprise Windows Server Infrastructure Home Lab">
-              <svg class="project-art" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
-                <defs>
-                  <linearGradient id="lab-bg" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#EDF3FF"/><stop offset="1" stop-color="#F8FBFF"/>
-                  </linearGradient>
-                  <pattern id="lab-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                    <path d="M24 0H0V24" fill="none" stroke="#1F5EFF" stroke-opacity=".07" stroke-width="1"/>
-                  </pattern>
-                </defs>
-                <rect width="480" height="300" fill="url(#lab-bg)"/>
-                <rect width="480" height="300" fill="url(#lab-grid)"/>
-                <circle cx="240" cy="152" r="118" fill="none" stroke="#1F5EFF" stroke-opacity=".14" stroke-dasharray="4 7"/>
-                <circle cx="240" cy="152" r="86" fill="none" stroke="#1F5EFF" stroke-opacity=".12"/>
-                <g fill="none" stroke="#1F5EFF" stroke-opacity=".32" stroke-width="1.3" stroke-dasharray="4 6">
-                  <path d="M211 128C168 104 122 92 97 86"/>
-                  <path d="M269 128C312 104 358 92 383 86"/>
-                  <path d="M202 168C154 188 110 200 84 206"/>
-                  <path d="M278 168C326 188 370 200 396 206"/>
-                  <path d="M240 208V238"/>
-                </g>
-                <g>
-                  <rect x="205" y="102" width="70" height="108" rx="9" fill="#fff" stroke="#1F5EFF" stroke-opacity=".38" stroke-width="1.4"/>
-                  <rect x="214" y="113" width="52" height="20" rx="3" fill="#EAF1FF"/>
-                  <rect x="214" y="140" width="52" height="20" rx="3" fill="#EAF1FF"/>
-                  <rect x="214" y="167" width="52" height="20" rx="3" fill="#EAF1FF"/>
-                  <circle cx="220" cy="123" r="2.6" fill="#1F5EFF"/>
-                  <circle cx="220" cy="150" r="2.6" fill="#0891B2"/>
-                  <circle cx="220" cy="177" r="2.6" fill="#1F5EFF"/>
-                  <path d="M230 123h28M230 150h22M230 177h26" stroke="#1F5EFF" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
-                  <text x="240" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#1F5EFF" letter-spacing="1">DC01</text>
-                </g>
-                <g fill="#fff" stroke="#1F5EFF" stroke-opacity=".32" stroke-width="1.3">
-                  <rect x="61" y="62" width="48" height="34" rx="4"/>
-                  <rect x="371" y="62" width="48" height="34" rx="4"/>
-                  <rect x="48" y="190" width="48" height="34" rx="4"/>
-                  <rect x="384" y="190" width="48" height="34" rx="4"/>
-                  <rect x="216" y="238" width="48" height="32" rx="4"/>
-                </g>
-                <g fill="#EAF1FF">
-                  <rect x="66" y="67" width="38" height="20" rx="2"/>
-                  <rect x="376" y="67" width="38" height="20" rx="2"/>
-                  <rect x="53" y="195" width="38" height="20" rx="2"/>
-                  <rect x="389" y="195" width="38" height="20" rx="2"/>
-                  <rect x="221" y="243" width="38" height="18" rx="2"/>
-                </g>
-                <g font-family="JetBrains Mono, monospace" font-size="6.5" fill="#3B5FAA" text-anchor="middle">
-                  <text x="85" y="109">WKS-01</text>
-                  <text x="395" y="109">WKS-02</text>
-                  <text x="72" y="237">WKS-03</text>
-                  <text x="408" y="237">WKS-04</text>
-                  <text x="240" y="284">WKS-05</text>
-                </g>
-                <text x="24" y="288" font-family="JetBrains Mono, monospace" font-size="8" fill="#1F5EFF" letter-spacing="1.5">VMWARE · WS2019</text>
-                <text x="456" y="288" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#5A7BC0" letter-spacing="1">AD DS · DNS · DHCP</text>
-              </svg>
-              <span class="badge badge--dark project-card__badge">Personal Project</span>
-              <span class="project-card__year">2025</span>
-            </button>
-            <div class="project-card__body">
-              <p class="project-card__kicker">VMware Workstation · Windows Server 2019</p>
-              <h3>Enterprise Windows Server Infrastructure Home Lab</h3>
-              <p class="project-card__desc">A virtual enterprise environment built end to end: one Windows Server 2019 domain controller with five Windows clients, running AD DS, DNS, DHCP, WDS, WSUS, and Group Policy.</p>
-              <ul class="chips chips--sm">
-                <li class="chip">VMware</li><li class="chip">Windows Server 2019</li><li class="chip">AD DS</li><li class="chip">GPO</li>
-              </ul>
-              <div class="project-card__footer">
-                <button class="link-btn js-project" type="button" data-project="server-lab" aria-haspopup="dialog" aria-controls="detail-modal">View project details <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
-                <span class="mono-index">01</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project-card" data-reveal data-delay="1">
-            <button class="project-card__cover project-card__cover--business js-project" type="button" data-project="startreck" aria-haspopup="dialog" aria-controls="detail-modal" aria-label="Open details for Network Design and Implementation for StarTreck Business Solutions">
-              <svg class="project-art" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
-                <defs>
-                  <linearGradient id="biz-bg" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#F0F7FF"/><stop offset="1" stop-color="#E8F4FB"/>
-                  </linearGradient>
-                  <pattern id="biz-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                    <path d="M24 0H0V24" fill="none" stroke="#0891B2" stroke-opacity=".08" stroke-width="1"/>
-                  </pattern>
-                </defs>
-                <rect width="480" height="300" fill="url(#biz-bg)"/>
-                <rect width="480" height="300" fill="url(#biz-grid)"/>
-                <g font-family="JetBrains Mono, monospace" font-size="7.5" fill="#5B7FA6" letter-spacing="1.2">
-                  <text x="22" y="74">CORE</text>
-                  <text x="22" y="142">DIST</text>
-                  <text x="22" y="212">ACCESS</text>
-                </g>
-                <g stroke="#0891B2" stroke-opacity=".18" stroke-dasharray="3 5">
-                  <path d="M22 80h436M22 148h436M22 218h436"/>
-                </g>
-                <g fill="none" stroke="#1F5EFF" stroke-opacity=".5" stroke-width="1.4">
-                  <path d="M190 96v22M290 96v22M190 118h100"/>
-                  <path d="M195 118v18M260 118v18M320 118v18"/>
-                  <path d="M145 168v20M145 168l-58 40M145 168l128 40"/>
-                  <path d="M260 168v20M260 168l-37 40M260 168l108 40"/>
-                  <path d="M320 168v20M320 168l-18 40M320 168l88 40"/>
-                </g>
-                <g fill="#fff" stroke="#1F5EFF" stroke-opacity=".4" stroke-width="1.3">
-                  <rect x="176" y="52" width="58" height="28" rx="5"/>
-                  <rect x="246" y="52" width="58" height="28" rx="5"/>
-                  <rect x="175" y="120" width="46" height="22" rx="4"/>
-                  <rect x="258" y="120" width="46" height="22" rx="4"/>
-                  <rect x="120" y="170" width="50" height="22" rx="4"/>
-                  <rect x="235" y="170" width="50" height="22" rx="4"/>
-                  <rect x="315" y="170" width="50" height="22" rx="4"/>
-                </g>
-                <g font-family="JetBrains Mono, monospace" font-size="7" fill="#1B4F9C" text-anchor="middle">
-                  <text x="205" y="69">ISP-1</text>
-                  <text x="275" y="69">ISP-2</text>
-                  <text x="198" y="134">DSW-1</text>
-                  <text x="281" y="134">DSW-2</text>
-                  <text x="145" y="184">ASW-1</text>
-                  <text x="260" y="184">ASW-2</text>
-                  <text x="340" y="184">ASW-3</text>
-                </g>
-                <ellipse cx="240" cy="96" rx="42" ry="14" fill="#0B1526"/>
-                <text x="240" y="99" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#fff" letter-spacing="1">CORE</text>
-                <g fill="#EAF4FB" stroke="#0891B2" stroke-opacity=".35">
-                  <circle cx="145" cy="232" r="6"/><circle cx="238" cy="232" r="6"/><circle cx="260" cy="232" r="6"/><circle cx="340" cy="232" r="6"/>
-                </g>
-                <g font-family="JetBrains Mono, monospace" font-size="6.5" fill="#4B6D91">
-                  <text x="378" y="115">VLAN 10</text>
-                  <text x="378" y="128">VLAN 20</text>
-                  <text x="378" y="141">VLAN 30</text>
-                </g>
-                <g fill="#fff" stroke="#1F5EFF" stroke-opacity=".22">
-                  <rect x="374" y="104" width="8" height="8" rx="2"/><rect x="374" y="117" width="8" height="8" rx="2"/><rect x="374" y="130" width="8" height="8" rx="2"/>
-                </g>
-                <text x="24" y="288" font-family="JetBrains Mono, monospace" font-size="8" fill="#1F5EFF" letter-spacing="1.5">CORE – DISTRIBUTION – ACCESS</text>
-                <text x="456" y="288" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#5A7BC0" letter-spacing="1">VLSM · ACL · NAT</text>
-              </svg>
-              <span class="badge badge--dark project-card__badge">Academic</span>
-              <span class="project-card__year">2026</span>
-            </button>
-            <div class="project-card__body">
-              <p class="project-card__kicker">NIBM · Enterprise Network Design</p>
-              <h3>Network Design &amp; Implementation for StarTreck Business Solutions</h3>
-              <p class="project-card__desc">A secure, scalable multi-tenant enterprise network designed with a hierarchical Core–Distribution–Access architecture, VLAN segmentation, VLSM addressing, and dual-ISP redundancy.</p>
-              <ul class="chips chips--sm">
-                <li class="chip">Cisco</li><li class="chip">VLAN / VTP</li><li class="chip">Inter-VLAN</li><li class="chip">ACL / NAT</li>
-              </ul>
-              <div class="project-card__footer">
-                <button class="link-btn js-project" type="button" data-project="startreck" aria-haspopup="dialog" aria-controls="detail-modal">View project details <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
-                <span class="mono-index">02</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project-card" data-reveal data-delay="2">
-            <button class="project-card__cover project-card__cover--navy js-project" type="button" data-project="navy" aria-haspopup="dialog" aria-controls="detail-modal" aria-label="Open details for Navy Vessel Intelligent Monitoring and Automation System">
-              <svg class="project-art" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
-                <defs>
-                  <linearGradient id="navy-bg" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#081627"/><stop offset="1" stop-color="#102846"/>
-                  </linearGradient>
-                  <radialGradient id="navy-glow" cx="50%" cy="60%" r="60%">
-                    <stop offset="0" stop-color="#0EA5E9" stop-opacity=".28"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
-                  </radialGradient>
-                </defs>
-                <rect width="480" height="300" fill="url(#navy-bg)"/>
-                <rect width="480" height="300" fill="url(#navy-glow)"/>
-                <g fill="none" stroke="#38BDF8">
-                  <circle cx="240" cy="168" r="42" stroke-opacity=".45" stroke-width="1.2"/>
-                  <circle cx="240" cy="168" r="82" stroke-opacity=".28" stroke-width="1.1" stroke-dasharray="3 6"/>
-                  <circle cx="240" cy="168" r="122" stroke-opacity=".16" stroke-width="1"/>
-                  <path d="M240 20v296M90 168h300" stroke-opacity=".12" stroke-dasharray="2 6"/>
-                </g>
-                <g class="radar-sweep" style="transform-origin:240px 168px">
-                  <path d="M240 168 240 46 A122 122 0 0 1 344 108 Z" fill="#38BDF8" opacity=".14"/>
-                </g>
-                <g>
-                  <path d="M196 186h88l-12 16h-64l-12-16Z" fill="#7DD3FC" opacity=".85"/>
-                  <path d="M240 154v32M224 166l16-12 16 12" stroke="#BAE6FD" stroke-opacity=".7" stroke-width="1.4" fill="none"/>
-                  <path d="M250 154v-12" stroke="#BAE6FD" stroke-opacity=".5" stroke-width="1.2"/>
-                </g>
-                <g fill="#0B2038" stroke="#38BDF8" stroke-opacity=".5" stroke-width="1.1">
-                  <rect x="24" y="52" width="92" height="30" rx="6"/>
-                  <rect x="364" y="52" width="92" height="30" rx="6"/>
-                  <rect x="24" y="236" width="92" height="30" rx="6"/>
-                  <rect x="364" y="236" width="92" height="30" rx="6"/>
-                </g>
-                <g font-family="JetBrains Mono, monospace" font-size="6.6" fill="#BAE6FD" letter-spacing=".4">
-                  <text x="36" y="70">EMERGENCY ALERT</text>
-                  <text x="376" y="70">ACCESS AUTH</text>
-                  <text x="36" y="254">ENGINE PROTECT</text>
-                  <text x="376" y="254">NAV &amp; STABILITY</text>
-                </g>
-                <g>
-                  <circle cx="52" cy="64" r="2.2" fill="#22D3EE"/><circle cx="392" cy="64" r="2.2" fill="#22D3EE"/>
-                  <circle cx="52" cy="248" r="2.2" fill="#22D3EE"/><circle cx="392" cy="248" r="2.2" fill="#22D3EE"/>
-                </g>
-                <g fill="none" stroke="#38BDF8" stroke-opacity=".3" stroke-width="1">
-                  <path d="M116 67h62l28 36M116 251h54l42-52M364 67h-58l-28 36M364 251h-44l-42-52"/>
-                </g>
-                <g fill="#22D3EE"><circle cx="178" cy="103" r="2.4"/><circle cx="172" cy="199" r="2.4"/><circle cx="302" cy="103" r="2.4"/><circle cx="306" cy="199" r="2.4"/></g>
-                <text x="24" y="288" font-family="JetBrains Mono, monospace" font-size="8" fill="#7DD3FC" letter-spacing="1.5">DIGITAL LOGIC · ARDUINO UNO</text>
-                <text x="456" y="288" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#7DD3FC" letter-spacing="1">K-MAPS · 4 SUBSYSTEMS</text>
-              </svg>
-              <span class="badge badge--dark project-card__badge">Hardware</span>
-              <span class="project-card__year">2025</span>
-            </button>
-            <div class="project-card__body">
-              <p class="project-card__kicker">NIBM · Digital Logic &amp; Arduino</p>
-              <h3>Navy Vessel Intelligent Monitoring and Automation System</h3>
-              <p class="project-card__desc">A digital-logic monitoring and automation system for naval vessels, with four subsystems covering emergency alerts, access authorization, propulsion protection, and navigation stability.</p>
-              <ul class="chips chips--sm">
-                <li class="chip">Arduino</li><li class="chip">Logic ICs</li><li class="chip">Sensors</li><li class="chip">Prototyping</li>
-              </ul>
-              <div class="project-card__footer">
-                <button class="link-btn js-project" type="button" data-project="navy" aria-haspopup="dialog" aria-controls="detail-modal">View project details <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
-                <span class="mono-index">03</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="tag">[ 04 · Education &amp; Journey ]</span>
-          <h2>Education &amp; <em>Engineering Journey</em></h2>
-          <p>Formal study, Cisco pathways, and the awards and teams around them.</p>
-        </div>
-
-        <div class="journey" data-reveal>
-          <div class="tablist" role="tablist" aria-label="Journey view">
-            <button class="tab is-active" id="tab-education" type="button" role="tab" aria-selected="true" aria-controls="panel-education">Education &amp; Certifications <span class="tab__count">5</span></button>
-            <button class="tab" id="tab-leadership" type="button" role="tab" aria-selected="false" aria-controls="panel-leadership" tabindex="-1">Awards &amp; Leadership <span class="tab__count">12</span></button>
-          </div>
-
-          <div class="tabpanel" id="panel-education" role="tabpanel" aria-labelledby="tab-education">
-            <ol class="timeline">
-              <li class="timeline__item">
-                <span class="timeline__node" aria-hidden="true"></span>
-                <article class="card timeline__card">
-                  <div class="timeline__top">
-                    <span class="badge badge--soft">Jul 2025 – Aug 2026</span>
-                    <span class="badge badge--live">Ongoing</span>
-                  </div>
-                  <h3>Diploma in Network Engineering</h3>
-                  <p class="timeline__org">National Institute of Business Management (NIBM)</p>
-                  <p class="timeline__desc">Network design, enterprise infrastructure, and hands-on Cisco lab work. Currently maintaining a GPA of 3.86.</p>
-                  <ul class="tag-row"><li>Network Engineering</li><li>GPA 3.86</li></ul>
-                </article>
-              </li>
-              <li class="timeline__item">
-                <span class="timeline__node" aria-hidden="true"></span>
-                <article class="card timeline__card">
-                  <div class="timeline__top">
-                    <span class="badge badge--soft">Oct 2025 – Jan 2026</span>
-                    <span class="badge badge--soft">Completed</span>
-                  </div>
-                  <h3>Certificate in Network Engineering</h3>
-                  <p class="timeline__org">National Institute of Business Management (NIBM)</p>
-                  <p class="timeline__desc">Focused coursework in routing, switching, network fundamentals, and security foundations.</p>
-                  <ul class="tag-row"><li>Routing &amp; Switching</li><li>Network Security</li></ul>
-                </article>
-              </li>
-              <li class="timeline__item">
-                <span class="timeline__node" aria-hidden="true"></span>
-                <article class="card timeline__card">
-                  <div class="timeline__top">
-                    <span class="badge badge--soft">Jan 2025 – Sep 2025</span>
-                    <span class="badge badge--soft">Completed</span>
-                  </div>
-                  <h3>Diploma in Computer Hardware with Network</h3>
-                  <p class="timeline__org">National Youth Service Council · Vocational Training Center, Dehiwala</p>
-                  <p class="timeline__desc">PC hardware diagnostics, assembly, structured network cabling, and IT support fundamentals.</p>
-                  <ul class="tag-row"><li>Hardware</li><li>Network Cabling</li></ul>
-                </article>
-              </li>
-              <li class="timeline__item">
-                <span class="timeline__node" aria-hidden="true"></span>
-                <article class="card timeline__card">
-                  <div class="timeline__top">
-                    <span class="badge badge--soft">Cisco Networking Academy</span>
-                    <span class="badge badge--soft">Completed</span>
-                  </div>
-                  <h3>CCNA Learning Path</h3>
-                  <p class="timeline__org">Cisco Networking Academy</p>
-                  <p class="timeline__desc">Covered network fundamentals, IPv4 addressing, routing and switching, VLANs, and troubleshooting.</p>
-                  <ul class="tag-row"><li>Cisco</li><li>Networking</li></ul>
-                </article>
-              </li>
-              <li class="timeline__item">
-                <span class="timeline__node" aria-hidden="true"></span>
-                <article class="card timeline__card">
-                  <div class="timeline__top">
-                    <span class="badge badge--soft">Cisco Networking Academy</span>
-                    <span class="badge badge--soft">Completed</span>
-                  </div>
-                  <h3>Network Security</h3>
-                  <p class="timeline__org">Cisco Networking Academy</p>
-                  <p class="timeline__desc">Security fundamentals including threat awareness, secure network design, and firewall concepts.</p>
-                  <ul class="tag-row"><li>Network Security</li><li>Cisco</li></ul>
-                </article>
-              </li>
-            </ol>
-          </div>
-
-          <div class="tabpanel" id="panel-leadership" role="tabpanel" aria-labelledby="tab-leadership" hidden>
-            <div class="awards-grid">
-              <article class="card award-card">
-                <header class="card-head">
-                  <div class="card-title">
-                    <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg></span>
-                    <h3>Awards</h3>
-                  </div>
-                </header>
-                <ul class="award-list">
-                  <li><span class="award-medal">1</span><div><strong>NetCom — SLIIT CodeFest 2026</strong><span>Network Configuration Competition · Merit Award</span></div></li>
-                  <li><span class="award-medal">2</span><div><strong>Sri Lankan Schools' Senior Karate-Do</strong><span>1st Place · 2018 &amp; 2019 · 3rd Place · 2022</span></div></li>
-                  <li><span class="award-medal">3</span><div><strong>National Karate Championship 2021</strong><span>2nd Place</span></div></li>
-                  <li><span class="award-medal">4</span><div><strong>South Asian Karate Championship 2022</strong><span>3rd Place</span></div></li>
-                  <li><span class="award-medal">5</span><div><strong>All Island School Games (Karate) 2019</strong><span>3rd Place</span></div></li>
-                  <li><span class="award-medal">6</span><div><strong>All Island Schools' Dance &amp; Ballet 2017</strong><span>3rd Place</span></div></li>
-                </ul>
-              </article>
-
-              <article class="card award-card">
-                <header class="card-head">
-                  <div class="card-title">
-                    <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
-                    <h3>Leadership &amp; Activities</h3>
-                  </div>
-                </header>
-                <ul class="award-list">
-                  <li><span class="award-medal"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span><div><strong>Director of Environmental Services</strong><span>Rotaract Club of NIBM</span></div></li>
-                  <li><span class="award-medal"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span><div><strong>Core Team Member</strong><span>AWS Student Builder Group — NIBM</span></div></li>
-                  <li><span class="award-medal"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></span><div><strong>Marketing Team Lead</strong><span>JamborIEEE 2026</span></div></li>
-                  <li><span class="award-medal"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span><div><strong>Member — IEEE Student Branch</strong><span>NIBM</span></div></li>
-                  <li><span class="award-medal"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg></span><div><strong>National Karate Team Member</strong><span>2018 – 2023</span></div></li>
-                  <li><span class="award-medal"><svg class="icon" aria-hidden="true"><use href="#i-school"></use></svg></span><div><strong>Junior &amp; Senior Prefect</strong><span>2019 – 2023</span></div></li>
-                </ul>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GITHUB -->
-    <section class="section" id="github">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="tag">[ 05 · Open Source &amp; Profiles ]</span>
-          <h2>Code &amp; <em>Open Source</em></h2>
-          <p>Public repositories, experiments, and the work I share as I learn.</p>
-        </div>
-
-        <div class="stats-row">
-          <div class="card stat-tile" data-reveal>
-            <div class="stat-tile__head"><span class="mono-label">Public Repositories</span><span class="stat-tile__icon"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></span></div>
-            <strong class="stat-tile__value" data-gh-repos>8</strong>
-            <span class="stat-tile__sub">Live from GitHub</span>
-          </div>
-          <div class="card stat-tile" data-reveal data-delay="1">
-            <div class="stat-tile__head"><span class="mono-label">Cisco Pathways</span><span class="stat-tile__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span></div>
-            <strong class="stat-tile__value">2</strong>
-            <span class="stat-tile__sub">CCNA + Network Security</span>
-          </div>
-          <div class="card stat-tile" data-reveal data-delay="2">
-            <div class="stat-tile__head"><span class="mono-label">Operating Systems</span><span class="stat-tile__icon"><svg class="icon" aria-hidden="true"><use href="#i-monitor"></use></svg></span></div>
-            <strong class="stat-tile__value">5</strong>
-            <span class="stat-tile__sub">Windows &amp; Linux platforms</span>
-          </div>
-          <div class="card stat-tile" data-reveal data-delay="3">
-            <div class="stat-tile__head"><span class="mono-label">Featured Builds</span><span class="stat-tile__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span></div>
-            <strong class="stat-tile__value">3</strong>
-            <span class="stat-tile__sub">Network · server · hardware</span>
-          </div>
-        </div>
-
-        <div class="github-grid">
-          <article class="card gh-profile" data-reveal>
-            <div class="gh-profile__top">
-              <img class="gh-avatar" src="assets/github-avatar.jpg" alt="GitHub avatar of ashandevin" width="64" height="64" loading="lazy">
-              <div class="gh-profile__id">
-                <h3>Devindu Charles</h3>
-                <a href="https://github.com/ashandevin" target="_blank" rel="noopener noreferrer" class="gh-handle">@ashandevin</a>
-              </div>
-              <a class="icon-link" href="https://github.com/ashandevin" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile">
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
-              </a>
-            </div>
-            <p class="gh-bio">Network Engineering Student | CCNA | Exploring Cybersecurity &amp; Linux</p>
-            <ul class="chips gh-focus">
-              <li class="chip">Networking</li>
-              <li class="chip">Windows Server</li>
-              <li class="chip">Cybersecurity</li>
-            </ul>
-            <div class="gh-stats">
-              <div><strong data-gh-repos>8</strong><span>Public repos</span></div>
-              <div><strong data-gh-since>2023</strong><span>On GitHub since</span></div>
-            </div>
-            <a class="btn btn--primary btn--block" href="https://github.com/ashandevin" target="_blank" rel="noopener noreferrer">
-              View GitHub Profile
-              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
-            </a>
-          </article>
-
-          <article class="card gh-repos" data-reveal data-delay="1">
-            <header class="card-head gh-repos__head">
-              <h3>Recent repositories</h3>
-              <span class="badge badge--soft"><span data-gh-repos>8</span> Public</span>
-            </header>
-            <ul class="repo-list" id="repo-list">
-              <li>
-                <a class="repo" href="https://github.com/ashandevin/pawora" target="_blank" rel="noopener noreferrer">
-                  <span class="repo__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
-                  <span class="repo__main"><strong>pawora</strong><span class="repo__desc">PAWORA — pet-care storefront and adoption platform</span></span>
-                  <span class="repo__lang"><i class="lang-dot lang-php" aria-hidden="true"></i>PHP</span>
-                </a>
-              </li>
-              <li>
-                <a class="repo" href="https://github.com/ashandevin/dmw-day-05" target="_blank" rel="noopener noreferrer">
-                  <span class="repo__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
-                  <span class="repo__main"><strong>dmw-day-05</strong><span class="repo__desc">Public repository</span></span>
-                  <span class="repo__lang"><i class="lang-dot lang-css" aria-hidden="true"></i>CSS</span>
-                </a>
-              </li>
-              <li>
-                <a class="repo" href="https://github.com/ashandevin/dmw-day-04" target="_blank" rel="noopener noreferrer">
-                  <span class="repo__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
-                  <span class="repo__main"><strong>dmw-day-04</strong><span class="repo__desc">Public repository</span></span>
-                  <span class="repo__lang"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-folder"></use></svg>Repo</span>
-                </a>
-              </li>
-            </ul>
-            <a class="link-underline gh-repos__link" href="https://github.com/ashandevin?tab=repositories" target="_blank" rel="noopener noreferrer">
-              See all repositories
-              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- NOTES -->
-    <section class="section" id="notes">
-      <div class="container">
-        <div class="section-head section-head--split" data-reveal>
-          <div>
-            <span class="tag">[ 06 · Field Notes ]</span>
-            <h2>Engineering Notes &amp; <em>Write-ups</em></h2>
-            <p>Working notes from lab builds and network design coursework.</p>
-          </div>
-          <span class="tag tag--muted">2025 – 2026</span>
-        </div>
-
-        <div class="notes-grid">
-          <article class="card note-card" data-reveal>
-            <div class="note-card__meta">
-              <span class="badge badge--soft">Network Design</span>
-              <span class="mono-meta">6 min read · 2026</span>
-            </div>
-            <h3>Designing a secure multi-tenant enterprise network</h3>
-            <p>Notes from the StarTreck Business Solutions build — hierarchical design, VLAN segmentation, VLSM addressing, inter-VLAN routing, and dual-ISP resilience.</p>
-            <div class="note-card__footer">
-              <button class="link-btn js-note" type="button" data-note="startreck">Read note <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
-              <span class="mono-index">Note 01</span>
-            </div>
-          </article>
-          <article class="card note-card" data-reveal data-delay="1">
-            <div class="note-card__meta">
-              <span class="badge badge--soft">Systems</span>
-              <span class="mono-meta">5 min read · 2025</span>
-            </div>
-            <h3>Building an enterprise Windows Server lab in VMware</h3>
-            <p>One server, five clients, and the services that make a domain useful — Active Directory, DNS, DHCP, WDS, WSUS, and Group Policy, assembled end to end.</p>
-            <div class="note-card__footer">
-              <button class="link-btn js-note" type="button" data-note="server-lab">Read note <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
-              <span class="mono-index">Note 02</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-head section-head--center" data-reveal>
-          <span class="tag">[ 07 · Inquiries &amp; Collaboration ]</span>
-          <h2>Let's Build <em>Something Reliable.</em></h2>
-          <p>Have a network challenge, an infrastructure project, or an opportunity? Reach out directly or drop a message.</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-links" data-reveal>
-            <div class="card contact-card">
-              <div class="contact-card__body">
-                <span class="mono-label">Direct Email</span>
-                <strong>ashandevin@gmail.com</strong>
-                <span class="contact-card__sub">Direct channel for collaborations and inquiries</span>
-              </div>
-              <button class="icon-link" id="copy-email" type="button" data-email="ashandevin@gmail.com" aria-label="Copy email address">
-                <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
-              </button>
-            </div>
-
-            <a class="card contact-card" href="https://www.linkedin.com/in/devindu-charles" target="_blank" rel="noopener noreferrer">
-              <div class="contact-card__body">
-                <span class="mono-label">Professional Network</span>
-                <strong>LinkedIn / Devindu Charles</strong>
-                <span class="contact-card__sub">Connect and message directly</span>
-              </div>
-              <span class="icon-link" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
-            </a>
-
-            <a class="card contact-card" href="https://github.com/ashandevin" target="_blank" rel="noopener noreferrer">
-              <div class="contact-card__body">
-                <span class="mono-label">Code &amp; Repositories</span>
-                <strong>GitHub / ashandevin</strong>
-                <span class="contact-card__sub">Projects, experiments, and coursework</span>
-              </div>
-              <span class="icon-link" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
-            </a>
-
-            <div class="card contact-card contact-card--static">
-              <div class="contact-card__body">
-                <span class="mono-label">Base Location</span>
-                <strong>Colombo, Sri Lanka</strong>
-                <span class="contact-card__sub">UTC +5:30 · Working across remote time zones</span>
-              </div>
-              <span class="icon-link icon-link--static" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
-            </div>
-          </div>
-
-          <article class="card contact-form-card" data-reveal data-delay="1">
-            <h3>Direct Message</h3>
-            <p class="contact-form-card__sub">Send a quick note and I'll get back to you by email.</p>
-            <form id="contact-form" novalidate>
-              <div class="form-row">
-                <div class="field">
-                  <label for="cf-name">Your Name</label>
-                  <input id="cf-name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
-                </div>
-                <div class="field">
-                  <label for="cf-email">Your Email</label>
-                  <input id="cf-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-                </div>
-              </div>
-              <div class="field">
-                <label for="cf-subject">Subject</label>
-                <input id="cf-subject" name="subject" type="text" placeholder="Project inquiry / infrastructure discussion">
-              </div>
-              <div class="field">
-                <label for="cf-message">Message</label>
-                <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about the network, system, or opportunity…" required></textarea>
-              </div>
-              <button class="btn btn--primary btn--block" type="submit">
-                Transmit Message
-                <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
-              </button>
-              <p class="form-note" id="form-status" role="status" aria-live="polite">This opens your email app with the message pre-filled.</p>
-            </form>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="brand brand--light" href="#home">Devindu Charles<span class="brand__dot" aria-hidden="true"></span></a>
-          <p>Cybersecurity Undergraduate · Colombo, Sri Lanka</p>
-        </div>
-        <div class="footer__links">
-          <a href="https://github.com/ashandevin" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/devindu-charles" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="mailto:ashandevin@gmail.com">Email</a>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <p>© <span id="year">2026</span> Devindu Charles. Built with HTML, CSS &amp; JavaScript.</p>
-        <nav class="footer__nav" aria-label="Footer">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#notes">Notes</a>
-        </nav>
-      </div>
-    </div>
-  </footer>
-
-  <button class="to-top" id="to-top" type="button" aria-label="Scroll back to top" title="Scroll to top">
-    <svg class="to-top__ring" viewBox="0 0 44 44" aria-hidden="true">
-      <circle cx="22" cy="22" r="19" fill="none" stroke="rgba(11,21,38,.10)" stroke-width="2"></circle>
-      <circle class="to-top__progress" cx="22" cy="22" r="19" fill="none" stroke="#1F5EFF" stroke-width="2" stroke-linecap="round"></circle>
-    </svg>
-    <svg class="icon to-top__icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
-  </button>
-
-  <div class="modal" id="detail-modal" aria-hidden="true">
-    <div class="modal__backdrop" data-modal-close></div>
-    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close dialog">
-        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
-      </button>
-      <div class="modal__content" id="modal-content"></div>
-    </div>
+    <footer class="foot">
+      <p>© 2026 Devindu Charles. All rights reserved.</p>
+    </footer>
   </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="js/main.js" defer></script>
-  <script>
-    (function () {
-      function rescue() {
-        if (window.__portfolioReady) return;
-        var preloader = document.getElementById("preloader");
-        if (preloader) preloader.classList.add("is-done");
-        document.querySelectorAll("[data-reveal]").forEach(function (el) {
-          el.classList.add("is-visible");
-        });
-      }
-      window.addEventListener("load", function () { window.setTimeout(rescue, 1200); });
-      window.setTimeout(rescue, 3500);
-    })();
-  </script>
 </body>
 </html>
