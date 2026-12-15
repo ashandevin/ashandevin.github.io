@@ -308,15 +308,16 @@ def check_workflows() -> None:
     archive = "archive/${GITHUB_SHA}.tar.gz"
     checkout_use = re.compile(r"(?m)^\s*(?:-\s*)?uses:\s*actions/checkout\b")
     pages_problems = []
-    for needle in ("actions/upload-pages-artifact", "actions/deploy-pages", archive, "branches: [main]"):
+    guard = "github.ref == 'refs/heads/main'"
+    for needle in ("actions/upload-pages-artifact", "actions/deploy-pages", archive, "branches: [main]", guard):
         if needle not in pages:
             pages_problems.append(f"missing {needle}")
     if checkout_use.search(pages):
         pages_problems.append("uses actions/checkout (incompatible with this SHA-256 repo)")
-    check(not pages_problems, "deploy workflow uses the SHA-256 snapshot workaround", f"pages.yml: {'; '.join(pages_problems)}")
+    check(not pages_problems, "deploy workflow is production-only and uses the SHA-256 snapshot workaround", f"pages.yml: {'; '.join(pages_problems)}")
 
     qa_problems = []
-    for needle in (archive, "scripts/qa.py"):
+    for needle in (archive, "scripts/qa.py", "branches: [development]"):
         if needle not in qa:
             qa_problems.append(f"missing {needle}")
     if checkout_use.search(qa):
